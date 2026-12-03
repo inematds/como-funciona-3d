@@ -1,0 +1,207 @@
+{
+ "titulo": "Como nasce um drone",
+ "voz": {
+  "ref": "nei",
+  "exaggeration": 0.6,
+  "cfg_weight": 0.6,
+  "temperature": 0.75
+ },
+ "falas": [
+  {
+   "id": "01-tabua",
+   "texto": "Quatro hélices numa tábua. Isso já voa?",
+   "cores": {
+    "tábua": "a",
+    "voa": "y"
+   }
+  },
+  {
+   "id": "02-peso",
+   "texto": "Quase. A tábua é pesada e tapa o vento que a hélice joga pra baixo.",
+   "cores": {
+    "pesada": "l",
+    "tapa": "l"
+   }
+  },
+  {
+   "id": "03-chassi",
+   "texto": "Então a gente corta o que atrapalha. Sobra um xis, com uma hélice em cada ponta. Esse é o chassi.",
+   "cores": {
+    "xis": "a",
+    "chassi": "a"
+   }
+  },
+  {
+   "id": "04-motor",
+   "texto": "Só que hélice não gira sozinha. Cada uma ganha um motor.",
+   "cores": {
+    "motor": "a"
+   }
+  },
+  {
+   "id": "05-bobina",
+   "texto": "Dentro dele, as bobinas de cobre ficam paradas, e os ímãs correm em volta. Sem escova raspando, dura mais.",
+   "cores": {
+    "bobinas": "a",
+    "ímãs": "a",
+    "dura": "y"
+   }
+  },
+  {
+   "id": "06-esc",
+   "texto": "Ligou na bateria e nada. Falta alguém acendendo as bobinas uma de cada vez, para os ímãs correrem atrás. É o controlador do motor.",
+   "cores": {
+    "nada": "l",
+    "controlador": "a"
+   }
+  },
+  {
+   "id": "07-piao",
+   "texto": "Decolou, mas saiu rodando sem parar, que nem um pião.",
+   "cores": {
+    "pião": "l"
+   }
+  },
+  {
+   "id": "08-torque",
+   "texto": "As quatro hélices giram para o mesmo lado, então o corpo roda para o lado contrário.",
+   "cores": {
+    "contrário": "l"
+   }
+  },
+  {
+   "id": "09-diagonal",
+   "texto": "O conserto: duas pra cá, duas pra lá, em diagonal.",
+   "cores": {
+    "diagonal": "a"
+   }
+  },
+  {
+   "id": "10-sopro",
+   "texto": "Só que agora duas sopram pra cima, e ele nem sai da mesa.",
+   "cores": {
+    "cima": "l"
+   }
+  },
+  {
+   "id": "11-espelho",
+   "texto": "A saída é usar hélice espelhada nessas duas. Agora as quatro empurram o ar pra baixo.",
+   "cores": {
+    "espelhada": "a",
+    "baixo": "a"
+   }
+  },
+  {
+   "id": "12-capota",
+   "texto": "Por isso, quem troca uma hélice de lugar vê o drone capotar.",
+   "cores": {
+    "capotar": "l"
+   }
+  },
+  {
+   "id": "13-radio",
+   "texto": "Subiu. E como pilota? Você mexe a alavanca, e o comando vai por rádio.",
+   "cores": {
+    "rádio": "a"
+   }
+  },
+  {
+   "id": "14-cerebro",
+   "texto": "Mas o controle não manda nas hélices. Ele avisa um computador, que decide a força de cada motor. Esse é o cérebro.",
+   "cores": {
+    "não": "l",
+    "computador": "a",
+    "cérebro": "y"
+   }
+  },
+  {
+   "id": "15-frente",
+   "texto": "Pra ir pra frente, aceleram as de trás, e ele inclina.",
+   "cores": {
+    "trás": "l",
+    "inclina": "a"
+   }
+  },
+  {
+   "id": "16-giro",
+   "texto": "Pra girar, um par em diagonal acelera, e o outro freia. Aquele giro do começo virou o volante.",
+   "cores": {
+    "acelera": "a",
+    "freia": "l",
+    "volante": "y"
+   }
+  },
+  {
+   "id": "17-vento",
+   "texto": "Aí bate um vento, e ele tomba.",
+   "cores": {
+    "tomba": "l"
+   }
+  },
+  {
+   "id": "18-giroscopio",
+   "texto": "Entra o giroscópio: um chip com pecinhas microscópicas, que vibram e sentem cada giro. Tem modelo que mede oito mil vezes por segundo.",
+   "cores": {
+    "giroscópio": "a",
+    "vibram": "a",
+    "oito": "y",
+    "mil": "y"
+   }
+  },
+  {
+   "id": "19-corrige",
+   "texto": "O cérebro corrige cada motor, e ele fica de pé.",
+   "cores": {
+    "corrige": "a"
+   }
+  },
+  {
+   "id": "20-deriva",
+   "texto": "De pé, mas indo embora com o vento.",
+   "cores": {
+    "embora": "l"
+   }
+  },
+  {
+   "id": "21-gps",
+   "texto": "Na rua, o GPS diz onde ele está.",
+   "cores": {
+    "GPS": "a"
+   }
+  },
+  {
+   "id": "22-camera",
+   "texto": "Dentro de casa o sinal quase some. Então uma câmera olha o chão. Se o desenho do tapete anda, ele sabe que está escapando, e volta.",
+   "cores": {
+    "câmera": "a",
+    "escapando": "l",
+    "volta": "y"
+   }
+  },
+  {
+   "id": "23-carcaca",
+   "texto": "Fecha a carcaça, e pronto: seu drone.",
+   "cores": {
+    "drone": "y"
+   }
+  },
+  {
+   "id": "24-parado",
+   "texto": "Solta as alavancas, e ele fica parado no ar.",
+   "cores": {
+    "parado": "a"
+   }
+  },
+  {
+   "id": "25-fim",
+   "texto": "As quatro hélices eram a parte fácil.",
+   "cores": {
+    "fácil": "y"
+   }
+  }
+ ],
+ "velocidade": 1.24,
+ "pausa": 0.16,
+ "cauda": 4.2,
+ "inicio": 1.0
+}

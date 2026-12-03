@@ -1,0 +1,12 @@
+saida/
+.obra/
+*.wav
+node_modules/
+__pycache__/
+*.lock
+*.codex.log
+filmes/*/voz/
+longrun/
+__pycache__/
+guia/assets/quem-*.png
+guia/assets/banner*.png

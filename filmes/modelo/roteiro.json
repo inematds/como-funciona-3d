@@ -1,0 +1,10 @@
+{
+ "titulo": "Como funciona uma lanterna",
+ "voz": { "ref": "nei", "exaggeration": 0.6, "cfg_weight": 0.6, "temperature": 0.75 },
+ "velocidade": 1.2, "pausa": 0.2, "inicio": 0.6, "cauda": 1.6,
+ "falas": [
+  { "id": "01-pilha", "texto": "A pilha guarda a energia.", "cores": { "pilha": "a" } },
+  { "id": "02-botao", "texto": "O botão fecha o caminho até a lâmpada.", "cores": { "botão": "y" } },
+  { "id": "03-luz", "texto": "E a luz sai pela frente.", "cores": { "luz": "y" } }
+ ]
+}
