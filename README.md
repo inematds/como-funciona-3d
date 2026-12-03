@@ -4,7 +4,7 @@
 
 **Você conta o assunto. A IA monta as peças. Sai um filme 3D.** Um motor grátis que faz filmes de desenho animado em 3D, daqueles que desmontam um objeto e mostram o que tem dentro.
 
-[Guia](https://inematds.github.io/como-funciona-3d/guia/) · [Construir do zero (playbook)](PLAYBOOK.md)
+[English](README.en.md) · [Español](README.es.md) · [Guia](https://inematds.github.io/como-funciona-3d/guia/) · [Construir do zero (playbook)](PLAYBOOK.md)
 
 ## O que é
 
