@@ -6,6 +6,8 @@
 
 [English](README.en.md) · [Español](README.es.md) · [Guia](https://inematds.github.io/como-funciona-3d/guia/) · [Construir do zero (playbook)](PLAYBOOK.md)
 
+🎬 Vídeo: https://www.youtube.com/watch?v=1Xdqwu1oHAA
+
 ## O que é
 
 O como-funciona-3d é um kit que transforma um roteiro em um filme 3D vertical (1080×1920). Serve para quem quer explicar como uma coisa funciona: um drone, uma lanterna, o seu produto. As peças são montadas por código, e a hélice cai na tela quando a narração diz "hélice". Nenhum gerador de vídeo com IA entra no filme, então a mesma cena sai igual toda vez. Você precisa de um computador com Node, Python e FFmpeg, e do Claude Code ou do Codex para escrever as peças junto com você.

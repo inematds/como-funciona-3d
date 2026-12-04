@@ -6,6 +6,8 @@
 
 [English](README.en.md) · [Español](README.es.md) · [Guide](https://inematds.github.io/como-funciona-3d/guia/en/) · [Build from scratch (playbook)](PLAYBOOK.md) (in Portuguese)
 
+🎬 Video (in Portuguese): https://www.youtube.com/watch?v=1Xdqwu1oHAA
+
 ## What it is
 
 como-funciona-3d is a kit that turns a script into a vertical 3D film (1080×1920). It's for anyone who wants to explain how something works: a drone, a flashlight, your own product. The parts are built with code, and the propeller drops onto the screen when the narration says "propeller". No AI video generator is used in the film, so the same scene comes out identical every time. You need a computer with Node, Python and FFmpeg, and Claude Code or Codex to write the parts together with you.
