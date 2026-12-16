@@ -39,8 +39,8 @@ export default async function montar({ cena, cam, f, car, T, comum }) {
   const voltasS = (t) => { const d = (m.q0 - m.s0) / 2, k = (t - m.s0) / d, i = Math.floor(k), u = k - i; return 350 + 720 * (i + (u < 0.3 ? 0.42 * (u / 0.3) : 0.42 + 0.58 * Math.pow((u - 0.3) / 0.7, 0.75))); }; // tranco: voa na explosão, arrasta no resto
   const ang = (t) => {
     if (t < m.r0) return t < m.desce ? 360 : t < m.desce + 1.5 ? 360 + golpe(t, m.desce) : 360 + golpe(t, m.desce + 1.5, Math.max(1, m.r0 - m.desce - 1.5));
-    if (t < m.v0) return linha(t, [[m.r0, 0], [m.gira - 0.1, 0], [m.gira + 0.1, 12], [f('04', 'uma', 0), 372 + 360 * Math.round((f('04', 'uma') - m.gira) / 1.5 - 1)], [m.morre, 732 + 360 * Math.round((f('04', 'uma') - m.gira) / 1.5 - 1)], [m.morre + 0.5, 820 + 360 * Math.round((f('04', 'uma') - m.gira) / 1.5 - 1)]]);
-    if (t < m.c0) return 130;
+    if (t < m.v0) return linha(t, [[m.r0, 0], [m.gira - 0.1, 0], [m.gira + 0.15, 14], [m.morre, 362], [m.morre + 0.7, 440]]); // uma volta só, e para
+    if (t < m.c0) return 440 + 50 * passa(t, m.v0, m.v0 + 0.5);
     if (t < m.t0) return linha(t, [[m.c0, 490], [m.pux, 490], [m.t0, 490 + 230 * 4]]) % 720;
     if (t < m.e0) return linha(t, [[m.t0, 690], [m.t1, 720], [m.t2, 900], [m.t3, 1080], [m.t4, 1260], [m.t5, 1440], [m.e0, 1440 + 320]]);
     if (t < m.s0) return linha(t, [[m.e0, 322], [m.raio, 346]]);
@@ -93,8 +93,8 @@ export default async function montar({ cena, cam, f, car, T, comum }) {
       const r1 = entre(t, m.raio, m.s0) && (Math.floor((t - m.raio) * 9) % 2 === 0 || t < m.raio + 0.25); mostra(ra, r1 || (t >= m.s0 && c.f >= 352 && c.f < 366 && t < m.i0)); ra.position.set(0.0, 2.33, 0.2); ra.scale.setScalar(0.62 + 0.25 * Math.sin(t * 40)); ra.rotation.z = Math.sin(t * 23) * 0.25;
       // conteúdo do cilindro
       const g4 = t >= m.t0 && !eletr; if (t < m.r0) { const k1 = t - m.desce, k2 = k1 - 1.5, u = k2 >= 0 ? k2 : k1; encher(c, u >= 0 && u < 0.6 ? 'fogo' : null, 1 - trecho(u, 0.3, 0.6), t); boom(est, t, k2 >= 0 ? m.desce + 1.5 : m.desce, 0.3, 0.6); treme = Math.max(treme, u >= 0 ? 0.8 * (1 - trecho(u, 0, 0.25)) : 0); }
-      else if (t < m.v0) { const u = ((a % 360) + 360) % 360, vivo = t > m.gira && t < m.morre; if (t >= f('04', 'uma', 0)) encher(c, u < 170 && vivo && t < m.morre - 0.3 ? 'fogo' : 'fumaca', t < m.morre ? 0.9 : 1, t); else encher(c, vivo && u > 8 && u < 175 ? 'fogo' : null, 1 - 0.5 * u / 180, t); est.visible = vivo && u > 5 && u < 60; est.scale.setScalar(0.5); }
-      else if (t < m.c0) { encher(c, 'fumaca', 1 - passa(t, m.solta, m.valv + 0.4), t); if (entre(t, m.entra, m.solta - 0.15)) encher(c, 'mistura', passa(t, m.entra, m.solta - 0.3), t); if (entre(t, m.v0, m.entra)) encher(c, null); if (entre(t, m.solta - 0.15, m.c0)) encher(c, 'fumaca', 1 - passa(t, m.solta + 0.1, m.valv + 0.5), t); est.visible = false; }
+      else if (t < m.v0) { const vivo = t > m.gira; if (a < 178) encher(c, vivo && a > 8 ? 'fogo' : null, 1 - 0.4 * a / 180, t); else encher(c, 'fumaca', mix(0.45, 1, trecho(a, 178, 380)), t); est.visible = vivo && a > 5 && a < 60; est.scale.setScalar(0.5); }
+      else if (t < m.c0) { encher(c, 'fumaca', 1 - passa(t, m.solta, m.valv + 0.4), t); if (entre(t, m.entra, m.solta - 0.15)) encher(c, 'mistura', passa(t, m.entra, m.solta - 0.3), t); if (t < m.entra) encher(c, 'fumaca', 1 - passa(t, m.entra - 0.35, m.entra), t); if (entre(t, m.solta - 0.15, m.c0)) encher(c, 'fumaca', 1 - passa(t, m.solta + 0.1, m.valv + 0.5), t); est.visible = false; }
       else if (t < m.t0) { encher(c, null); est.visible = false; }
       else if (eletr) { encher(c, 'aperta', 1, t); est.visible = false; }
       else { doCiclo(c, t); est.visible = c.f >= 358 && c.f < 420; est.scale.setScalar(0.3 + 0.32 * Math.sin(Math.PI * trecho(c.f, 350, 425))); if (est.visible) treme = Math.max(treme, t < m.q0 && t > m.s0 ? 1.4 : 0.3); }
