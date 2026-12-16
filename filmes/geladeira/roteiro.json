@@ -1,0 +1,135 @@
+{
+ "titulo": "Como funciona a geladeira",
+ "voz": {
+  "ref": "nei",
+  "exaggeration": 0.6,
+  "cfg_weight": 0.6,
+  "temperature": 0.75
+ },
+ "velocidade": 1.2,
+ "pausa": 0.18,
+ "cauda": 4.4,
+ "inicio": 0.35,
+ "falas": [
+  {
+   "id": "01-gancho",
+   "texto": "Sua geladeira não fabrica frio. Ela arranca o calor da comida e joga na sua cozinha.",
+   "cores": {
+    "não": "l",
+    "calor": "y"
+   }
+  },
+  {
+   "id": "02-alcool",
+   "texto": "Faz o teste: passa álcool na mão e assopra. Gelou? É o líquido virando vapor, e levando embora o calor da sua pele.",
+   "cores": {
+    "gelou": "a",
+    "vapor": "a"
+   }
+  },
+  {
+   "id": "03-liquido",
+   "texto": "Agora imagina um líquido que ferve a quase doze graus abaixo de zero. Para ele, até tomate gelado é fogão aceso.",
+   "cores": {
+    "ferve": "y",
+    "doze": "a"
+   }
+  },
+  {
+   "id": "04-evaporador",
+   "texto": "Ele corre num cano dentro da geladeira. Ferve ali, e puxa o calor da comida. É o evaporador.",
+   "cores": {
+    "puxa": "y",
+    "evaporador": "a"
+   }
+  },
+  {
+   "id": "05-acabou",
+   "texto": "Só que ferveu, virou gás, e acabou o líquido. Ou você compra mais todo dia, ou usa o mesmo de novo.",
+   "cores": {
+    "acabou": "l",
+    "mesmo": "y"
+   }
+  },
+  {
+   "id": "06-problema",
+   "texto": "Para voltar a ser líquido, ele tem que largar esse calor. Mas calor só vai do quente para o frio, e o gás está mais frio que a cozinha.",
+   "cores": {
+    "largar": "y",
+    "frio": "l"
+   }
+  },
+  {
+   "id": "07-compressor",
+   "texto": "O truque é apertar. Gás apertado esquenta, que nem bomba de encher pneu. Quem aperta é o compressor, aquele que ronca lá embaixo.",
+   "cores": {
+    "esquenta": "y",
+    "compressor": "a"
+   }
+  },
+  {
+   "id": "08-condensador",
+   "texto": "Agora ele está mais quente que a cozinha. Corre pela grade de trás, solta o calor no ar, e vira líquido de novo. É o condensador.",
+   "cores": {
+    "quente": "l",
+    "condensador": "a"
+   }
+  },
+  {
+   "id": "09-expansao",
+   "texto": "Só que é um líquido quente e espremido. Então ele passa por um tubo bem fininho, a pressão despenca, e ele gela na hora. Esse tubinho faz o papel da válvula de expansão.",
+   "cores": {
+    "quente": "l",
+    "despenca": "y",
+    "expansão": "a"
+   }
+  },
+  {
+   "id": "10-ciclo",
+   "texto": "E volta para o começo. Ferve, aperta, solta o calor, despenca. Sempre o mesmo gás, dando voltas.",
+   "cores": {
+    "ferve": "a",
+    "aperta": "l",
+    "mesmo": "y"
+   }
+  },
+  {
+   "id": "11-termostato",
+   "texto": "Se ninguém mandar parar, congela até a alface. O termostato sente a temperatura, e desliga o compressor. Esquentou, liga de novo.",
+   "cores": {
+    "congela": "l",
+    "termostato": "a"
+   }
+  },
+  {
+   "id": "12-porta",
+   "texto": "Por isso, porta aberta não refresca a cozinha. Esquenta! O calor sai por trás, e o da tomada vai junto.",
+   "cores": {
+    "não": "l",
+    "esquenta": "l"
+   }
+  },
+  {
+   "id": "13-numero",
+   "texto": "Em muita geladeira nova, esse gás é primo do gás de cozinha. E vai tão pouco, que um botijão daria para mais de oitenta.",
+   "cores": {
+    "primo": "a",
+    "oitenta": "y"
+   }
+  },
+  {
+   "id": "14-pergunta",
+   "texto": "E a sua, ronca o dia inteiro? Conta aqui.",
+   "cores": {
+    "ronca": "y"
+   }
+  },
+  {
+   "id": "15-fim",
+   "texto": "E tem mais, grátis, no inema ponto club.",
+   "cores": {
+    "grátis": "y"
+   }
+  }
+ ]
+}

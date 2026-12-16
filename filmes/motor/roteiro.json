@@ -1,0 +1,186 @@
+{
+ "titulo": "Como funciona o motor do carro",
+ "voz": {
+  "ref": "nei",
+  "exaggeration": 0.6,
+  "cfg_weight": 0.6,
+  "temperature": 0.75
+ },
+ "velocidade": 1.2,
+ "pausa": 0.18,
+ "cauda": 4.4,
+ "inicio": 0.35,
+ "falas": [
+  {
+   "id": "01-lata",
+   "texto": "Seu carro anda na base da explosão. Uma gota de gasolina numa lata fechada, uma faísca, e a tampa voa.",
+   "cores": {
+    "explosão": "y",
+    "voa": "y"
+   }
+  },
+  {
+   "id": "02-pistao",
+   "texto": "Só que tampa voando não empurra nada. Então ela fica presa num tubo, e só desce e sobe. É o pistão.",
+   "cores": {
+    "nada": "l",
+    "pistão": "a"
+   }
+  },
+  {
+   "id": "03-virabrequim",
+   "texto": "Mas roda não desce e sobe, roda gira. A biela empurra uma manivela, igual à do moedor de café. É o virabrequim.",
+   "cores": {
+    "gira": "l",
+    "virabrequim": "a"
+   }
+  },
+  {
+   "id": "04-fumaca",
+   "texto": "Uma volta, e morreu. O tubo ficou cheio de fumaça, e sem gasolina nova.",
+   "cores": {
+    "morreu": "l",
+    "fumaça": "l"
+   }
+  },
+  {
+   "id": "05-valvulas",
+   "texto": "Então abrimos duas portas no teto. Uma deixa entrar ar com gasolina, a outra solta a fumaça. São as válvulas.",
+   "cores": {
+    "válvulas": "a"
+   }
+  },
+  {
+   "id": "06-comando",
+   "texto": "E quem abre cada porta na hora certa? Um eixo com calombos, puxado pelo próprio motor. É o comando.",
+   "cores": {
+    "hora": "l",
+    "comando": "a"
+   }
+  },
+  {
+   "id": "07-tempos",
+   "texto": "Agora cada coisa tem a sua vez. Desce e puxa a mistura. Sobe e aperta. Explode e empurra. Sobe e limpa. São os quatro tempos.",
+   "cores": {
+    "puxa": "a",
+    "aperta": "y",
+    "explode": "l",
+    "limpa": "a",
+    "quatro": "y",
+    "tempos": "y"
+   }
+  },
+  {
+   "id": "08-vela",
+   "texto": "Falta o fogo. A bateria, com doze volts, não solta faísca. A bobina multiplica isso por mais de mil, e o raio salta na ponta da vela.",
+   "cores": {
+    "doze": "l",
+    "mil": "y",
+    "vela": "a"
+   }
+  },
+  {
+   "id": "09-tranco",
+   "texto": "Só que é uma explosão a cada duas voltas. O motor anda aos trancos.",
+   "cores": {
+    "trancos": "l"
+   }
+  },
+  {
+   "id": "10-quatro",
+   "texto": "Então são quatro pistões, cada um na sua vez. E um disco pesado guarda o embalo entre uma explosão e outra. É o volante do motor.",
+   "cores": {
+    "quatro": "a",
+    "volante": "a"
+   }
+  },
+  {
+   "id": "11-injecao",
+   "texto": "E quanta gasolina vai? Um computador mede o ar que entra, e o bico injetor borrifa a dose certa.",
+   "cores": {
+    "quanta": "l",
+    "injetor": "a"
+   }
+  },
+  {
+   "id": "12-borboleta",
+   "texto": "Por isso o seu pé não joga gasolina. Ele abre uma portinha para o ar, a borboleta. Mais ar, mais gasolina.",
+   "cores": {
+    "não": "l",
+    "borboleta": "a"
+   }
+  },
+  {
+   "id": "13-calor",
+   "texto": "Mas cada explosão é mais quente que lava de vulcão. Sem ajuda, o motor travaria em minutos.",
+   "cores": {
+    "lava": "l",
+    "travaria": "l"
+   }
+  },
+  {
+   "id": "14-agua",
+   "texto": "Quem salva é a água. Ela corre em volta do tubo, pega o calor e leva para o radiador, onde o vento esfria.",
+   "cores": {
+    "água": "a",
+    "radiador": "a"
+   }
+  },
+  {
+   "id": "15-oleo",
+   "texto": "Esfregue as mãos: esquenta e gasta. Com as peças é igual. Uma bomba põe óleo entre elas, e ele escorre de volta para o cárter.",
+   "cores": {
+    "gasta": "l",
+    "óleo": "a",
+    "cárter": "a"
+   }
+  },
+  {
+   "id": "16-escape",
+   "texto": "E a fumaça? Passa por uma colmeia que quebra boa parte do veneno, o catalisador. Depois, o silencioso engole o barulho.",
+   "cores": {
+    "veneno": "l",
+    "catalisador": "a",
+    "silencioso": "a"
+   }
+  },
+  {
+   "id": "17-partida",
+   "texto": "E quem dá a primeira volta? Antes, era manivela, no braço. Hoje, é um motorzinho elétrico, o motor de partida.",
+   "cores": {
+    "primeira": "l",
+    "partida": "a"
+   }
+  },
+  {
+   "id": "18-numero",
+   "texto": "A três mil giros por minuto, cada pistão leva vinte e cinco explosões por segundo.",
+   "cores": {
+    "vinte": "y",
+    "cinco": "y"
+   }
+  },
+  {
+   "id": "19-energia",
+   "texto": "E de cada dez gotas de gasolina, pelo menos sete se perdem, quase tudo em calor. No máximo três empurram o carro.",
+   "cores": {
+    "sete": "l",
+    "três": "y"
+   }
+  },
+  {
+   "id": "20-pergunta",
+   "texto": "Qual dessas peças já te deu prejuízo? Conta aqui.",
+   "cores": {
+    "prejuízo": "y"
+   }
+  },
+  {
+   "id": "21-fim",
+   "texto": "E tem mais, grátis, no inema ponto club.",
+   "cores": {
+    "grátis": "y"
+   }
+  }
+ ]
+}

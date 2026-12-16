@@ -12,13 +12,26 @@
 
 O como-funciona-3d é um kit que transforma um roteiro em um filme 3D vertical (1080×1920). Serve para quem quer explicar como uma coisa funciona: um drone, uma lanterna, o seu produto. As peças são montadas por código, e a hélice cai na tela quando a narração diz "hélice". Nenhum gerador de vídeo com IA entra no filme, então a mesma cena sai igual toda vez. Você precisa de um computador com Node, Python e FFmpeg, e do Claude Code ou do Codex para escrever as peças junto com você.
 
-O kit traz dois filmes: **drone** (2 min 3 s, 25 falas) e **modelo** (uma lanterna, cerca de 9 s), que é o ponto de partida do seu.
+O kit traz quatro filmes: **motor**, **geladeira**, **drone** (2 min 3 s, 25 falas) e **modelo** (uma lanterna, cerca de 9 s), que é o ponto de partida do seu.
+
+## O método: a escada de problemas
+
+Serve para explicar **qualquer** sistema, com ou sem vídeo. Começa pelo efeito mais simples, e cada peça nova só entra para
+resolver o problema que a anterior deixou. No fim, o sistema inteiro dá uma volta e um número surpreende.
+
+```
+efeito simples → "só que…" → peça que resolve → "só que…" → próxima peça → … → sistema inteiro → número que surpreende
+```
+
+O passo a passo, o portão de conferência dos fatos e o **pedido pronto para colar na IA trocando só o assunto** estão em
+[METODO.md](METODO.md). Dois filmes feitos com ele: `filmes/motor/` (da gota de gasolina ao motor inteiro) e
+`filmes/geladeira/` (ela não fabrica frio, tira calor), cada um com a sua tabela de fatos em `FATOS.md`.
 
 ## Como começar: cole este pedido na sua IA
 
 ```
-Leia o repositório https://github.com/inematds/como-funciona-3d (README.md, PLAYBOOK.md e CLAUDE.md).
-Quero um filme 3D curto explicando como funciona: <SEU ASSUNTO>.
+Leia o repositório https://github.com/inematds/como-funciona-3d (README.md, METODO.md, PLAYBOOK.md e CLAUDE.md).
+Quero um filme 3D curto explicando como funciona: <SEU ASSUNTO>. Monte o roteiro pela escada de problemas do METODO.md.
 Antes de mexer em qualquer coisa: confira se o meu computador tem o que precisa, diga em linguagem simples o que
 falta e me mostre o roteiro com as falas e a lista de peças. Só instale ou crie arquivos depois do meu sim.
 Depois siga o PLAYBOOK, me mostre as fotos das peças antes de animar e a folha de quadros antes do render.
@@ -63,7 +76,8 @@ Com a sua gravação, o tempo de cada palavra é **estimado** pelo tamanho dela 
 
 | # | Passo | Quem | Comando |
 |---|---|---|---|
-| 1 | Escolher o assunto e escrever as falas | 🧠 você com a IA | `node ferramentas/novo.mjs <nome>` e editar `roteiro.json` |
+| 1 | Escolher o assunto, montar a escada de problemas e escrever as falas | 🧠 você com a IA | pedido do [METODO.md](METODO.md), `node ferramentas/novo.mjs <nome>` e editar `roteiro.json` |
+| 1b | Portão dos fatos: cada número, ordem e causa com fonte ou conta | 🧠 você com a IA | `filmes/<nome>/FATOS.md` |
 | 2 | Gravar ou ensaiar a voz e dar tempo às palavras | ⚙️ script | `python3 ferramentas/voz.py <nome> --mudo` ou `--so-montar` |
 | 3 | Montar as peças | 🤖 Claude Code/Codex | editar `pecas.js` |
 | 4 | Conferir as peças em fotos | 🧠 você | `node ferramentas/prova.mjs <nome>` → `saida/<nome>/prova/` |

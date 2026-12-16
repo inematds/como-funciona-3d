@@ -52,11 +52,13 @@ Conferência → `ok: filmes/meu-filme/ (roteiro.json, pecas.js, filme.js)`
 ### Passo 3 — Escrever as falas · 🤖 com você
 Cada fala tem `id` (dois dígitos que não se repetem e um nome: `01-abertura`, `02-motor`), `texto` e, se quiser, `cores` (palavra → `a` azul ou `y` amarelo). Pedido:
 ```
-Reescreva filmes/meu-filme/roteiro.json para explicar como funciona <ASSUNTO> em 6 a 10 falas curtas.
-Comece pela cena que dá curiosidade. Uma ideia por fala. Cada id começa com dois dígitos em ordem (01-abertura, 02-motor). Confira cada fato e me diga de qual não tem certeza.
+Leia METODO.md. Reescreva filmes/meu-filme/roteiro.json para explicar como funciona <ASSUNTO> pela escada de problemas,
+em 6 a 10 falas curtas (12 a 22 para um filme de 2 minutos). Comece pelo efeito mais simples que já funciona; cada peça
+nova resolve o problema que a anterior deixou. Uma ideia por fala. Cada id começa com dois dígitos em ordem (01-abertura, 02-motor). 
+Escreva filmes/meu-filme/FATOS.md: cada número, ordem, sentido e causa, com a fonte ou a conta. Sem fonte, tire da fala.
 Não mexa em motor/.
 ```
-Conferência: `python3 -m json.tool filmes/meu-filme/roteiro.json > /dev/null && echo ok` → `ok` (os ids são conferidos no passo 4)
+Conferência: `python3 -m json.tool filmes/meu-filme/roteiro.json > /dev/null && echo ok` → `ok` (os ids são conferidos no passo 4). **Portão dos fatos:** só siga para a voz com toda linha de `FATOS.md` preenchida. Voz gravada trava os tempos.
 
 ### Passo 4 — Dar tempo às palavras · ⚙️ script
 ```bash
@@ -78,6 +80,7 @@ Conferência: `node ferramentas/prova.mjs meu-filme` → uma foto por peça em `
 ```
 Reescreva filmes/meu-filme/filme.js (hoje ele é o da lanterna) com as peças e as falas novas. Prenda cada entrada a uma palavra com f('02', 'palavra', -0.2). Tudo tem de ser conta de t:
 toda peça recebe posição, giro e visibilidade em todo quadro. Uma câmera por ideia. Nenhuma peça atravessa outra.
+Movimento que depende de outro sai da mesma conta (no motor, um ângulo só manda em pistão, biela, comando, válvulas e faísca).
 ```
 Conferência: `node ferramentas/render.mjs meu-filme --folha` → duas fotos de cada fala em `saida/meu-filme/folha/` (a "folha de quadros"). `fala 02: não achei "…"` quer dizer que o filme.js cita uma palavra que não está naquela fala.
 
@@ -121,3 +124,4 @@ A lista completa está em `FALHAS.md`.
 - Outro cenário: acrescente uma função em `motor/cenarios.js`, sem citar o assunto.
 - Outra marca no fim: troque `motor/marca/logo.png`.
 - Estude `filmes/drone/`: 25 falas, motor aberto, placa, giroscópio e sala.
+- Estude `filmes/motor/` (um ângulo manda em tudo) e `filmes/geladeira/` (gás andando num circuito fechado): os dois seguem o [METODO.md](METODO.md).
