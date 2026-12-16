@@ -104,7 +104,7 @@ export const ret = (x0, y0, x1, y1) => [[x0, y0], [x1, y0], [x1, y1], [x0, y1]];
 export function caminho(pts, fechado = false, tensao = 0.35) { const c = new THREE.CatmullRomCurve3(pts.map(p => p.isVector3 ? p : V(...p)), fechado, 'catmullrom', tensao); c.arcLengthDivisions = 600; c.getLengths(); return c; }
 // n bolinhas num caminho. anda(desloc, {k, de, ate, some}) põe cada uma em (i/n + desloc), só no pedaço de..ate
 export function fluxo(em, curva, n, r, mat, o = {}) {
-  const g = grupo(em), R = sorteio(o.sem || 3), geo = new THREE.SphereGeometry(r, 14, 10), b = [...Array(n)].map(() => { const m = malha(geo, mat, { em: g, semSombra: true }); m.userData = { a: R() * 6.283, d: Math.sqrt(R()) * (o.raio || 0), v: 0.75 + R() * 0.5 }; return m; });
+  const g = grupo(em), R = sorteio(o.sem || 3), geo = new THREE.SphereGeometry(r, 14, 10), b = [...Array(n)].map(() => { const m = malha(geo, mat, { em: g, semSombra: true }); m.userData = { semSombra: true, a: R() * 6.283, d: Math.sqrt(R()) * (o.raio || 0), v: 0.75 + R() * 0.5 }; return m; });
   g.userData.b = b; g.userData.anda = (desloc, q = {}) => { const de = q.de ?? 0, ate = q.ate ?? 1; b.forEach((m, i) => { const u = (((i / n + desloc) % 1) + 1) % 1, p = de + (ate - de) * u; m.visible = i / n < (q.k ?? 1); if (!m.visible) return; curva.getPointAt(limita(p, 0, 1), m.position); const w = m.userData; m.position.y += Math.cos(w.a) * w.d; m.position.z += Math.sin(w.a) * w.d * (o.chato ?? 1); const e = o.ponta === 0 ? 1 : Math.min(1, u * 9, (1 - u) * 9); m.scale.setScalar(Math.max(0.01, e * (q.tam ? q.tam(u, i) : w.v))); if (q.cor) q.cor(m, u); }); }; return g;
 }
 // correia em volta de rodas: rodas = [{x, y, r}] no plano xy. Devolve os pontos do contorno, no sentido horário visto de +z
