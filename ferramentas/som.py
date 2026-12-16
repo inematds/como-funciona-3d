@@ -33,6 +33,10 @@ def helice(d):
     t = tt(d); e = np.clip(np.minimum(t/.5, (d-t)/.35), 0, 1); x = 0
     for j, fr in enumerate((118, 121.3, 124.1, 119.6)): ph = 2*np.pi*np.cumsum(fr*(.55+.45*e)*(1+.012*np.sin(2*np.pi*(.7+.3*j)*t)))/S; x = x + np.sin(ph) + .5*np.sin(2*ph) + .22*np.sin(3*ph)
     return x * e * .12
+def estouro(): t = tt(.7); x = rng.normal(size=len(t)); x = np.convolve(x, np.ones(40)/40, 'same') * 5; return (x * np.exp(-t*9) + .9*np.sin(2*np.pi*(44*t + 70*(1-np.exp(-t*22))/22)) * np.exp(-t*7)) * np.minimum(1, t*400)
+def maquina(d):  # motor ou compressor em marcha: batida surda e regular
+    t = tt(d); e = np.clip(np.minimum(t/.4, (d-t)/.4), 0, 1); p = (t * 11) % 1
+    return (np.sin(2*np.pi*52*t) * np.exp(-p*5) + .5*np.sin(2*np.pi*104*t) * np.exp(-p*7) + .25*np.sin(2*np.pi*31*t)) * e * .5
 for e in ev:
     t, k = e[0], e[1]; d = e[2] if len(e) > 2 else 0
     if k == 'toc': poe(fx, t, toc(), .34)
@@ -41,6 +45,8 @@ for e in ev:
     elif k == 'erro': poe(fx, t, erro(), .22)
     elif k == 'serra': poe(fx, t, serra(d), .12)
     elif k == 'helice' and d > .3: poe(fx, t, helice(d), .16)
+    elif k == 'estouro': poe(fx, t, estouro(), .3)
+    elif k == 'maquina' and d > .3: poe(fx, t, maquina(d), .13)
     elif k == 'bipes':
         for j in range(int(d / .16)): poe(fx, t + j * .16, marimba(nota(88 + (j % 3) * 3), .12), .07, (j % 3 - 1) * .4)
 fade = np.clip(np.minimum(np.arange(N) / (S*.15), (N - np.arange(N)) / (S*1.2)), 0, 1)[:, None]

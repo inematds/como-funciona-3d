@@ -1,0 +1,10 @@
+<!doctype html><meta charset="utf-8"><style>@font-face{font-family:Sora;src:url(../../motor/fontes/Sora.ttf);font-weight:100 900}</style><body style="margin:0"><canvas id="c"></canvas><script type="module">
+// Fotografa cada função exportada de pecas.js, sozinha, enquadrada pelo tamanho dela. Não usa roteiro nem filme.js.
+import { THREE, grupo, mesa, V } from '../../motor/oficina.js'; import { Desenhista, comum } from '../../motor/tinta.js'; import { praca } from '../../motor/cenarios.js'; import * as P from './pecas.js';
+await document.fonts.load('800 50px Sora'); const c = document.getElementById('c'), d = new Desenhista(c, 1080, 1920, 2), cena = new THREE.Scene(), cam = new THREE.PerspectiveCamera(36, 1080 / 1920, .05, 400);
+comum.uSol.value.set(-.5, .72, .56).normalize(); praca(cena); mesa(cena); const G = {};
+for (const [n, f] of Object.entries(P)) if (typeof f === 'function') { const g = grupo(cena); f(g); g.visible = false; G[n] = g; }
+window.VISTAS = Object.keys(G); window.foto = v => { for (const n in G) G[n].visible = n === v; const g = G[v]; g.position.set(0, 0, 0); g.updateMatrixWorld(true); const b = new THREE.Box3().setFromObject(g), m = b.getCenter(V(0, 0, 0)), r = Math.max(.15, b.getSize(V(0, 0, 0)).length() / 2);
+  g.position.set(-m.x, .04 - b.min.y, -m.z); const y = m.y + g.position.y, k = r * 5.2; cam.position.set(k * .35, y + k * .38, k * .86); cam.lookAt(0, y, 0); cam.updateProjectionMatrix(); d.desenha(cena, cam, 1, { c: V(0, -1, 0), r: 9 }); return c.toDataURL('image/jpeg', .93); };
+const gl = d.r.getContext(), e = gl.getExtension('WEBGL_debug_renderer_info'); window.GPU = gl.getParameter(e.UNMASKED_RENDERER_WEBGL); window.PRONTO = true;
+</script>

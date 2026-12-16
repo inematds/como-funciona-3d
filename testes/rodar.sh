@@ -3,7 +3,7 @@
 set -uo pipefail
 cd "$(dirname "$0")/.."; F=${1:-drone}; N=0; R=0
 ok(){ N=$((N+1)); echo "ok   $1"; }; mal(){ N=$((N+1)); R=$((R+1)); echo "FALHA $1"; }
-if grep -riqE "drone|h[ée]lice|bateria" motor/*.js; then mal "motor/ cita o assunto do filme"; else ok "motor/ não cita o assunto"; fi
+if grep -riqE "drone|h[ée]lice|bateria|pist[ãa]o|virabrequim|geladeira|compressor" motor/*.js; then mal "motor/ cita o assunto do filme"; else ok "motor/ não cita o assunto"; fi
 python3 - "$F" <<'P' && ok "falas, tempos e palavras batem" || mal "falas x tempos"
 import json,sys
 b=f"filmes/{sys.argv[1]}/"; r=json.load(open(b+"roteiro.json"))["falas"]; t=json.load(open(b+"tempos.json")); f=t["falas"]
