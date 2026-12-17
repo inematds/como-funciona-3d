@@ -2,6 +2,26 @@
  "versao": 1,
  "videos": [
   {
+   "id": "sstsFPZNlQ8",
+   "titulo": "Como a geladeira gela? Entenda o caminho do calor em 3D",
+   "data": "2026-12-16",
+   "canal": "",
+   "tipo": "exemplo",
+   "formato": "16:9",
+   "idioma": "pt",
+   "fonte": "manual"
+  },
+  {
+   "id": "lj3NEj4KWto",
+   "titulo": "Como o motor do carro funciona por dentro: do pistão à vela em 3D",
+   "data": "2026-12-16",
+   "canal": "",
+   "tipo": "exemplo",
+   "formato": "16:9",
+   "idioma": "pt",
+   "fonte": "manual"
+  },
+  {
    "id": "1Xdqwu1oHAA",
    "tipo": "explicativo",
    "formato": "16:9",
