@@ -10,18 +10,28 @@
 
 ## What it is
 
-como-funciona-3d is a kit that turns a script into a vertical 3D film (1080×1920). It's for anyone who wants to explain how something works: a drone, a flashlight, your own product. The parts are built with code, and the propeller drops onto the screen when the narration says "propeller". No AI video generator is used in the film, so the same scene comes out identical every time. You need a computer with Node, Python and FFmpeg, and Claude Code or Codex to write the parts together with you.
+como-funciona-3d is a kit that turns a script into a vertical 3D film (1080×1920). It’s for anyone who wants to explain how something works, whether it’s a drone, a flashlight, or their own product. The parts are assembled in code, and the propeller drops into view when the narrator says “propeller.” The kit uses no AI video generator, so the same scene renders the same way every time. You’ll need a computer with Node, Python, and FFmpeg, plus Claude Code or Codex to help you build the parts.
 
-The kit comes with two films: **drone** (2 min 3 s, 25 lines) and **modelo** (a flashlight, about 9 s), which is the starting point for yours.
+The kit includes four films: **engine** (2 min 24 s, 21 lines of narration), **refrigerator** (1 min 46 s, 15 lines), **drone** (2 min 3 s, 25 lines), and **template** (a flashlight, about 9 s), which you can use as a starting point for your own film.
 
-## How to start: paste this request into your AI
+## The method: the problem ladder
+
+You can use it to explain **any** system, with or without video. Start with the simplest effect. Each new part comes in to solve the problem the previous one left behind. At the end, the whole system runs through one cycle, and you reveal a surprising number.
 
 ```
-Read the repository https://github.com/inematds/como-funciona-3d (README.md, PLAYBOOK.md and CLAUDE.md).
-I want a short 3D film explaining how this works: <YOUR TOPIC>.
-Before touching anything: check that my computer has what it needs, tell me in plain language what
-is missing, and show me the script with the lines and the list of parts. Only install or create files after I say yes.
-Then follow the PLAYBOOK, show me the photos of the parts before animating and the frame sheet before the render.
+simple effect → "but…" → part that solves the problem → "but…" → next part → … → whole system → surprising number
+```
+
+[METODO.md](METODO.md) contains the step-by-step instructions, the fact-checking checkpoint, and a **prompt you can paste into your AI assistant by changing just the topic**. Two films use this method: `filmes/motor/` (from a drop of gasoline to a complete engine) and `filmes/geladeira/` (how a refrigerator cools by removing heat). Each has its own fact table in `FATOS.md`.
+
+## How to get started: paste this prompt into your AI assistant
+
+```
+Read the repository at https://github.com/inematds/como-funciona-3d (README.md, METODO.md, PLAYBOOK.md, and CLAUDE.md).
+I want a short 3D film explaining how this works: <YOUR TOPIC>. Use the problem ladder in METODO.md to write the script.
+Before making any changes, check whether my computer has everything it needs, tell me in plain language what’s
+missing, and show me the script with the narration and parts list. Wait for my approval before installing anything or creating files.
+Then follow the PLAYBOOK. Show me images of the parts before animating them and a contact sheet of frames before rendering.
 ```
 
 ---

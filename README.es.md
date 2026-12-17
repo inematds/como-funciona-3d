@@ -10,18 +10,28 @@
 
 ## Qué es
 
-como-funciona-3d es un kit que convierte un guion en una película 3D vertical (1080×1920). Sirve para quien quiere explicar cómo funciona algo: un dron, una linterna, tu producto. Las piezas se arman con código, y la hélice cae en la pantalla justo cuando la narración dice "hélice". Ningún generador de video con IA entra en la película, así que la misma escena sale igual todas las veces. Necesitas una computadora con Node, Python y FFmpeg, y Claude Code o Codex para escribir las piezas junto contigo.
+como-funciona-3d es un kit que convierte un guion en una película 3D vertical (1080×1920). Sirve para quienes quieren explicar cómo funciona algo, ya sea un dron, una linterna o su propio producto. Las piezas se ensamblan mediante código y la hélice cae en la pantalla cuando la narración dice «hélice». La película se hace sin generadores de video con IA, así que la misma escena sale igual cada vez. Necesitas una computadora con Node, Python y FFmpeg, además de Claude Code o Codex para escribir contigo el código de las piezas.
 
-El kit trae dos películas: **drone** (2 min 3 s, 25 frases) y **modelo** (una linterna, unos 9 s), que es el punto de partida de la tuya.
+El kit incluye cuatro películas: **motor** (2 min 24 s, 21 frases de narración), **refrigerador** (1 min 46 s, 15 frases de narración), **dron** (2 min 3 s, 25 frases de narración) y **modelo** (una linterna, unos 9 s), que sirve de punto de partida para tu película.
 
-## Cómo empezar: pega este pedido en tu IA
+## El método: la escalera de problemas
+
+Sirve para explicar **cualquier** sistema, con o sin video. Empieza por el efecto más sencillo y cada pieza nueva entra solo para resolver el problema que dejó la anterior. Al final, el sistema completo da una vuelta y una cifra sorprende.
 
 ```
-Lee el repositorio https://github.com/inematds/como-funciona-3d (README.md, PLAYBOOK.md y CLAUDE.md).
-Quiero una película 3D corta que explique cómo funciona: <TU TEMA>.
-Antes de tocar cualquier cosa: revisa si mi computadora tiene lo que hace falta, dime en lenguaje simple lo que
-falta y muéstrame el guion con las frases y la lista de piezas. Solo instala o crea archivos después de mi sí.
-Después sigue el PLAYBOOK, muéstrame las fotos de las piezas antes de animar y la hoja de cuadros antes del render.
+efecto sencillo → «pero…» → pieza que lo resuelve → «pero…» → siguiente pieza → … → sistema completo → cifra que sorprende
+```
+
+En [METODO.md](METODO.md) están el paso a paso, el punto de control para verificar los hechos y la **solicitud lista para pegar en la IA cambiando solo el tema**. Dos películas hechas con este método son `filmes/motor/` (de la gota de gasolina al motor completo) y `filmes/geladeira/` (cómo el refrigerador extrae calor), cada una con su tabla de hechos en `FATOS.md`.
+
+## Cómo empezar: pega esta solicitud en tu IA
+
+```
+Lee el repositorio https://github.com/inematds/como-funciona-3d (README.md, METODO.md, PLAYBOOK.md y CLAUDE.md).
+Quiero una película 3D corta que explique cómo funciona este tema: <TU TEMA>. Prepara el guion siguiendo la escalera de problemas de METODO.md.
+Antes de hacer cambios, comprueba si mi computadora tiene lo necesario, dime en palabras sencillas qué
+falta y muéstrame el guion con las frases de la narración y la lista de piezas. Instala programas o crea archivos solo después de que te dé el visto bueno.
+Después, sigue el PLAYBOOK, muéstrame las fotos de las piezas antes de animarlas y la hoja de fotogramas antes de renderizar.
 ```
 
 ---
