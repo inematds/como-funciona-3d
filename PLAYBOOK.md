@@ -82,7 +82,7 @@ Reescreva filmes/meu-filme/filme.js (hoje ele é o da lanterna) com as peças e 
 toda peça recebe posição, giro e visibilidade em todo quadro. Uma câmera por ideia. Nenhuma peça atravessa outra.
 Movimento que depende de outro sai da mesma conta (no motor, um ângulo só manda em pistão, biela, comando, válvulas e faísca).
 ```
-Conferência: `node ferramentas/render.mjs meu-filme --folha` → duas fotos de cada fala em `saida/meu-filme/folha/` (a "folha de quadros"). `fala 02: não achei "…"` quer dizer que o filme.js cita uma palavra que não está naquela fala.
+Conferência: `node ferramentas/render.mjs meu-filme --folha` → duas fotos de cada fala em `saida/meu-filme/folha/` (a "folha de quadros"). Contador, número que sobe e etiqueta que fica menos de 2 s não aparecem nessa folha: peça os instantes de perto com `--tempos 93.4,93.6,93.8,94.0` e veja se o número final fica na tela tempo de ler, antes do corte. `fala 02: não achei "…"` quer dizer que o filme.js cita uma palavra que não está naquela fala.
 
 ### Passo 7 — Render, som e portão · ⚙️
 ```bash

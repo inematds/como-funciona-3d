@@ -12,7 +12,7 @@
 
 O como-funciona-3d é um kit que transforma um roteiro em um filme 3D vertical (1080×1920). Serve para quem quer explicar como uma coisa funciona: um drone, uma lanterna, o seu produto. As peças são montadas por código, e a hélice cai na tela quando a narração diz "hélice". Nenhum gerador de vídeo com IA entra no filme, então a mesma cena sai igual toda vez. Você precisa de um computador com Node, Python e FFmpeg, e do Claude Code ou do Codex para escrever as peças junto com você.
 
-O kit traz quatro filmes: **motor**, **geladeira**, **drone** (2 min 3 s, 25 falas) e **modelo** (uma lanterna, cerca de 9 s), que é o ponto de partida do seu.
+O kit traz quatro filmes: **motor** (2 min 24 s, 21 falas), **geladeira** (1 min 46 s, 15 falas), **drone** (2 min 3 s, 25 falas) e **modelo** (uma lanterna, cerca de 9 s), que é o ponto de partida do seu.
 
 ## O método: a escada de problemas
 
@@ -92,6 +92,7 @@ Com a sua gravação, o tempo de cada palavra é **estimado** pelo tamanho dela 
 
 - Filme do drone: 3.714 quadros em 151 s de render.
 - 7 instantes do filme pedidos em ordem trocada, em duas aberturas: diferença zero, pixel por pixel.
+- Filmes do motor e da geladeira (16/12/2026): 4.323 quadros em 177 s e 3.168 quadros em 181 s. Revisão independente: motor 8,5, sem defeito; geladeira 8 com quatro apontamentos (ficha do termostato confusa, etiqueta sobre o compressor) e 8,5 na conferência depois dos consertos.
 - Revisão independente do drone: 6,8 → 6,8 → 8,2. Uma das reprovações achou um erro de física (a hélice trocada subia). Os ajustes apontados na última nota foram feitos depois dela.
 
 ## O que ele não promete
