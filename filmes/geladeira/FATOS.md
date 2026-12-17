@@ -7,6 +7,7 @@
 | 03 | Ferve a quase doze graus abaixo de zero | R-600a (isobutano): −11,7 °C à pressão do ar, ficha de fabricante |
 | 04 | Dentro do evaporador ele ferve e puxa calor | mudança de líquido para gás a baixa pressão |
 | 06 | O gás está mais frio que a cozinha; calor só vai do quente para o frio | segunda lei da termodinâmica |
+| 06 (tela) | Etiqueta "gás: −12 °C" | a mesma temperatura de fervura da fala 03; em freezer a pressão é ainda mais baixa e o gás sai mais frio |
 | 07 | Gás apertado esquenta | compressão quase sem troca de calor; mesmo efeito da bomba de pneu |
 | 08 | A grade de trás solta o calor e o gás vira líquido | condensação a alta pressão. Em muito modelo novo a grade fica escondida na lateral |
 | 09 | O tubinho faz o papel da válvula de expansão | geladeira de casa usa tubo capilar; sistema grande usa válvula |
